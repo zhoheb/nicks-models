@@ -375,6 +375,12 @@ def _evaluate_market(event, market, offers, model_game, s):
             k = kelly_full(p_win, p_push, dec)
             stake_pct = min(s['max_bet_pct'], k * s['kelly_fraction'] * mult)
             verdict = 'BET' if ev >= s['min_ev'] and cons['sharp'] and stake_pct > 0 else 'LEAN'
+            if verdict == 'BET' and s.get('need_all_sharp') and not (len(others) >= s.get('min_sharp_books', 2) and beats == len(others)):
+                verdict = 'LEAN'  # V6.2
+                why.append(f'V6.2: needs +EV against every sharp book (at least {s.get("min_sharp_books", 2)}); this beats {beats} of {len(others)}')
+            if verdict == 'BET' and s.get('max_game_ev') and ev > s['max_game_ev']:
+                verdict = 'LEAN'  # V6.2
+                why.append(f'V6.2: a {ev:.0%} edge on a game line is too big to trust (stale or bad price?). Check the line first')
             bets.append({
                 'event_id': event.get('id'), 'commence_time': event.get('commence_time'),
                 'game': f'{event.get("away_team")} @ {event.get("home_team")}',
@@ -405,7 +411,10 @@ PROFIT_RULES = {'model_weight': 0.0, 'prop_model_weight': 0.0, 'kelly_fraction':
                 # V6.1 (Zach 2026-12-09): props need 3%+ edge, the simulated model must agree with the side,
                 # and only the markets where the new model beat the old one in the 2026 backtest are bet.
                 'prop_min_ev': .03, 'require_model_agrees': True,
-                'prop_focus': ('receiving_yards', 'receptions', 'rushing_yards', 'rushing_attempts')}
+                'prop_focus': ('receiving_yards', 'receptions', 'rushing_yards', 'rushing_attempts'),
+                # V6.2 (2026-12-24): game lines must be +EV against every sharp book (2+), game-line edges over 10%
+                # are treated as bad/stale prices, and one game can hold at most 2.5% of bankroll across all its picks.
+                'need_all_sharp': True, 'min_sharp_books': 2, 'max_game_ev': .10, 'game_cap_pct': .025}
 TIER_MIN_WIN = {5: .45, 4: .36, 3: .26, 2: .16, 1: 0}  # win chance needed for each grade (+700 = 12.5% -> 1/5)
 TIER_MIN_SCORE = {5: 60, 4: 48, 3: 36, 2: 0, 1: 0}
 
@@ -716,6 +725,29 @@ def _evaluate_props(event, groups, projections, s):
     return bets
 
 
+def _cap_game_exposure(bets, s):
+    """V6.2: picks on one game move together, so treat them as one bet: max game_cap_pct of bankroll per game.
+    Bets come in best-first order, so the best picks keep their stake and later ones shrink or drop to LEAN."""
+    cap = float(s.get('game_cap_pct') or 0)
+    if cap <= 0:
+        return
+    used = {}
+    for b in bets:
+        if b.get('verdict') != 'BET':
+            continue
+        key = b.get('event_id') or b.get('game')
+        room = cap - used.get(key, 0.0)
+        if room < .001:
+            b['verdict'] = 'LEAN'
+            b['why'] = list(b.get('why') or []) + [f'V6.2: this game already has {used.get(key, 0):.1%} of bankroll on it (max {cap:.1%} per game)']
+            continue
+        if b['stake_pct'] > room:
+            b['why'] = list(b.get('why') or []) + [f'V6.2: stake cut from {b["stake_pct"]:.2%} to {room:.2%} (max {cap:.1%} per game)']
+            b['stake_pct'] = round(room, 4)
+            b['stake'] = round(room * s['bankroll'], 2)
+        used[key] = used.get(key, 0.0) + b['stake_pct']
+
+
 def board(predictions=None, bankroll=1000, kelly_fraction=.25, model_weight=.15, min_ev=.02,
           max_bet_pct=.03, all_sharp_mult=2.0, max_mult=2.5, my_books=None, payload=None,
           prop_rows=None, prop_payloads=None, prop_model_weight=.35, min_show_ev=.005, prop_side=None,
@@ -733,7 +765,9 @@ def board(predictions=None, bankroll=1000, kelly_fraction=.25, model_weight=.15,
                   'max_bet_pct': min(s['max_bet_pct'], r['max_bet_pct']), 'max_mult': min(s['max_mult'], r['max_mult']),
                   'no_prop_overs': r['no_prop_overs'], 'skip_script_against': r['skip_script_against'], 'profit_rules': True,
                   'prop_min_ev': r.get('prop_min_ev', 0), 'require_model_agrees': r.get('require_model_agrees', False),
-                  'prop_focus': r.get('prop_focus')})
+                  'prop_focus': r.get('prop_focus'), 'need_all_sharp': r.get('need_all_sharp', False),
+                  'min_sharp_books': r.get('min_sharp_books', 0), 'max_game_ev': r.get('max_game_ev'),
+                  'game_cap_pct': r.get('game_cap_pct')})
     if not payload.get('ok'):
         return {'status': payload.get('status', 'NOT_FETCHED'), 'message': payload.get('message'),
                 'bets': [], 'books': [], 'settings': {**s, 'my_books': sorted(s['my_books'])}}
@@ -785,6 +819,8 @@ def board(predictions=None, bankroll=1000, kelly_fraction=.25, model_weight=.15,
     if tier_size:
         bets = assign_tiers(bets, tier_size)
     bets = sorted(bets, key=lambda b: (-b['grade'], -b['grade_score'], -b['ev']))
+    if profit_rules and s.get('game_cap_pct'):
+        _cap_game_exposure(bets, s)  # V6.2
     books = _book_table(events)
     requested = [b.strip() for b in ODDS_BOOKMAKERS.split(',') if b.strip()]
     present = {b['key'] for b in books}
@@ -799,7 +835,8 @@ def board(predictions=None, bankroll=1000, kelly_fraction=.25, model_weight=.15,
         'profit_rules': bool(profit_rules),
         'profit_rules_note': ('V6.1 rules on: sharp-market odds only, 2%+ edge (props 3%+, starters only, model must agree, '
                               'rec yds/receptions/rush yds/rush att only), no prop Overs, no props against game script, '
-                              '1/8 Kelly, max 1.5% per bet') if profit_rules else None,
+                              '1/8 Kelly, max 1.5% per bet. V6.2: game lines must beat every sharp book (2+) with an edge '
+                              'under 10%; max 2.5% of bankroll on any one game') if profit_rules else None,
     }
 
 

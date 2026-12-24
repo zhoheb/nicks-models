@@ -73,6 +73,22 @@ def _pregame_team_features(team_rows, model_features):
             ans[f"{stat}_l{w}"]=sum(v)/len(v)
     return ans
 
+_WX = {}
+def _forecast(r):
+    """V6.2: kickoff forecast for an upcoming outdoor game ({'wind_mph','temp_f'}), {} for domes or if unavailable."""
+    gid = r.get('game_id')
+    if r.get('home_score') is not None or not gid:
+        return {}
+    if gid not in _WX:
+        try:
+            import prop_role
+            wx = prop_role.weather(r.get('home_team'), LIVE_SEASON) or {}
+            same = (wx.get('game') or {}).get('game_id') == gid
+            _WX[gid] = wx if (same and wx.get('outdoor')) else {}
+        except Exception:
+            _WX[gid] = {}
+    return _WX[gid]
+
 def _row_for_game(r, tg, feats):
     home,away=r.get("home_team"),r.get("away_team")
     week=r.get("week")
@@ -86,9 +102,13 @@ def _row_for_game(r, tg, feats):
             if hv is None or av is None: row.append(np.nan); missing.append(f)
             else: row.append(float(hv)-float(av))
         elif f=="weather_wind":
-            v=r.get("wind"); row.append(np.nan if v is None else float(v)); missing += [f] if v is None else []
+            v=r.get("wind")
+            if v is None: v=_forecast(r).get("wind_mph")  # V6.2 forecast
+            row.append(np.nan if v is None else float(v)); missing += [f] if v is None else []
         elif f=="weather_temp":
-            v=r.get("temp"); row.append(np.nan if v is None else float(v)); missing += [f] if v is None else []
+            v=r.get("temp")
+            if v is None: v=_forecast(r).get("temp_f")  # V6.2 forecast
+            row.append(np.nan if v is None else float(v)); missing += [f] if v is None else []
         elif f.startswith("diff_"):
             raw=f.removeprefix("diff_")
             hv,av=hf.get(raw),af.get(raw)

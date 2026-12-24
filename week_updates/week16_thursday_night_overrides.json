@@ -1,0 +1,11 @@
+{
+ "_updated": "2026-12-24 Thu evening, NFL Week 16: Christmas-game final reports (GB, CHI, BUF, DEN, LA, SEA) + midweek news. Sources: team injury reports / Yahoo week 16 injury roundup.",
+ "Zach Charbonnet": {"status": "Out", "until": "2026-12-29", "note": "SEA RB, concussion, ruled out for Christmas vs LA"},
+ "Keleki Latu": {"status": "Out", "until": "2026-12-29", "note": "BUF TE, thumb, ruled out for Christmas at DEN"},
+ "Irvin Charles": {"status": "Questionable", "until": "2026-12-29", "note": "SEA WR, ribs"},
+ "Zavier Scott": {"status": "Questionable", "until": "2026-12-29", "note": "CHI RB, thumb, on IR with return window"},
+ "Colston Loveland": {"status": "Active", "until": "2026-12-29", "note": "CHI TE, cleared (knee), plays Christmas"},
+ "Drake London": {"status": "Questionable", "until": "2026-12-29", "note": "ATL WR, still in concussion protocol, limited practice"},
+ "Chase Brown": {"status": "Questionable", "until": "2026-12-29", "note": "CIN RB, ankle, limited; coach expects him to play"},
+ "Mike Evans": {"status": "Questionable", "until": "2026-12-29", "note": "SF WR, new left Achilles injury 12/17, DNP Wed"}
+}

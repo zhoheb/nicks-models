@@ -2,7 +2,7 @@
 
 An NFL betting model: game spreads/totals/moneylines, a market-first Betting Board, player props, Law of Touchdowns matchups, receiver matchup fit, player unders and first-quarter lines.
 
-**Live view-only dashboard:** https://zhoheb.github.io/nfl-edge-model/
+**Live view-only dashboard:** https://zhoheb.github.io/nicks-models/
 
 The site in `docs/` is a saved snapshot of the dashboard (static JSON, buttons that change things are off). The model itself runs locally in Python.
 

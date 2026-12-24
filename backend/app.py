@@ -511,4 +511,8 @@ def tonight():
     except Exception as e:
         return jsonify(stamp({"ok":False,"message":str(e),"data":{"games":[]}},"NFL Edge tonight test")),500
 
+# V6.2 Parlay tab (/api/parlay-legs)
+import parlay_builder
+parlay_builder.register(app,_board_inputs,_books,_num)
+
 if __name__=="__main__":app.run(host="127.0.0.1",port=PORT,debug=False)

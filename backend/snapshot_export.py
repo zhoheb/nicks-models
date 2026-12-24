@@ -17,9 +17,9 @@ API = 'http://127.0.0.1:8765'
 ENDPOINTS = ['health', 'adjusted-predictions', 'prop-market-scan', 'odds', 'data-status', 'tonight-props',
              'manual-props', 'all-player-predictions', 'games-board', 'receipts', 'underdog-lab', 'matchup-fit',
              'betting-board', 'board-picks', 'first-quarter', 'player-unders', 'law-of-touchdowns',
-             'receiver-matchups', 'prop-filters']
+             'receiver-matchups', 'prop-filters', 'parlay-legs']
 
-ALL_WEEKS = {'betting-board', 'player-unders', 'first-quarter'}
+ALL_WEEKS = {'betting-board', 'player-unders', 'first-quarter', 'parlay-legs'}
 
 
 def secret():

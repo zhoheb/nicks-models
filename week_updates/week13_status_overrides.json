@@ -1,0 +1,363 @@
+{
+ "_updated": "2026-12-03, NFL Week 13 Thursday (Wednesday practice reports + team news). Questionable/Doubtful = did not practice Wednesday; re-check Friday.",
+ "Tyler Shough": {
+  "status": "Out",
+  "until": "2027-01-15",
+  "note": "NO QB, separated right shoulder, about 6 weeks"
+ },
+ "Deshaun Watson": {
+  "status": "Out",
+  "until": "2027-02-15",
+  "note": "CLE QB, IR, season-ending knee"
+ },
+ "Drake Maye": {
+  "status": "Out",
+  "until": "2026-12-31",
+  "note": "NE QB, fibula fracture"
+ },
+ "Carson Beck": {
+  "status": "Doubtful",
+  "until": "2026-12-08",
+  "note": "ARI QB, back, DNP; Slovis expected to start"
+ },
+ "Justin Herbert": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "LAC QB, concussion, limited Wed, in protocol"
+ },
+ "Brock Purdy": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "SF QB, ankle, limited Wed"
+ },
+ "Kyler Murray": {
+  "status": "Out",
+  "until": "2026-12-08",
+  "note": "MIN QB, hamstring; Cousins starts"
+ },
+ "Jaxson Dart": {
+  "status": "Out",
+  "until": "2026-12-31",
+  "note": "NYG QB, IR knee"
+ },
+ "Drew Lock": {
+  "status": "Out",
+  "until": "2026-12-31",
+  "note": "SEA QB, IR elbow"
+ },
+ "Malik Willis": {
+  "status": "Out",
+  "until": "2026-12-14",
+  "note": "MIA QB, IR"
+ },
+ "Malik Washington": {
+  "status": "Out",
+  "until": "2027-02-15",
+  "note": "MIA WR, IR torn ACL"
+ },
+ "De'Von Achane": {
+  "status": "Out",
+  "until": "2027-02-15",
+  "note": "MIA RB, IR torn ACL"
+ },
+ "Dallas Goedert": {
+  "status": "Out",
+  "until": "2026-12-08",
+  "note": "PHI TE, shoulder, ruled out"
+ },
+ "DeVonta Smith": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "PHI WR, glute/elbow, DNP Wed"
+ },
+ "Tank Bigsby": {
+  "status": "Out",
+  "until": "2026-12-08",
+  "note": "PHI RB, IR (return window open)"
+ },
+ "Jeremiyah Love": {
+  "status": "Out",
+  "until": "2026-12-15",
+  "note": "ARI RB, ankle, out until after Week 14 bye"
+ },
+ "James Conner": {
+  "status": "Out",
+  "until": "2026-12-31",
+  "note": "ARI RB, IR foot"
+ },
+ "Michael Wilson": {
+  "status": "Out",
+  "until": "2027-02-15",
+  "note": "ARI WR, IR neck"
+ },
+ "Kendrick Bourne": {
+  "status": "Out",
+  "until": "2027-02-15",
+  "note": "ARI WR, IR tibia"
+ },
+ "Bam Knight": {
+  "status": "Doubtful",
+  "until": "2026-12-08",
+  "note": "ARI RB, back, DNP"
+ },
+ "Malik Nabers": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "NYG WR, heel, DNP Wed"
+ },
+ "Cam Skattebo": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "NYG RB, calf, DNP Wed"
+ },
+ "Tyrone Tracy Jr.": {
+  "status": "Out",
+  "until": "2026-12-08",
+  "note": "NYG RB, IR hamstring (return window open)"
+ },
+ "Kimani Vidal": {
+  "status": "Out",
+  "until": "2026-12-14",
+  "note": "LAC RB, MCL sprain, 2+ weeks"
+ },
+ "Keaton Mitchell": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "LAC RB, knee, DNP Wed"
+ },
+ "David Njoku": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "LAC TE, shoulder, DNP Wed"
+ },
+ "Mike Evans": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "SF WR, Achilles/rest day, DNP Wed"
+ },
+ "Deebo Samuel": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "SF WR, shoulder, DNP Wed"
+ },
+ "Deebo Samuel Sr.": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "SF WR, shoulder, DNP Wed"
+ },
+ "Ricky Pearsall": {
+  "status": "Out",
+  "until": "2027-02-15",
+  "note": "SF WR, IR knee"
+ },
+ "Christian Kirk": {
+  "status": "Out",
+  "until": "2026-12-31",
+  "note": "SF WR, IR knee"
+ },
+ "Jordan Watkins": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "SF WR, groin, limited Wed"
+ },
+ "Jalen Royals": {
+  "status": "Out",
+  "until": "2026-12-08",
+  "note": "KC WR, ankle, ruled out for Thursday"
+ },
+ "Puka Nacua": {
+  "status": "Out",
+  "until": "2027-02-15",
+  "note": "LA WR, IR, MCL surgery"
+ },
+ "Davante Adams": {
+  "status": "Out",
+  "until": "2026-12-08",
+  "note": "LA WR, IR hamstring, next chance Week 14"
+ },
+ "Davis Allen": {
+  "status": "Out",
+  "until": "2026-12-31",
+  "note": "LA TE, IR ankle"
+ },
+ "Terrance Ferguson": {
+  "status": "Out",
+  "until": "2027-02-15",
+  "note": "LA TE, IR ankle"
+ },
+ "Jordan Whittington": {
+  "status": "Out",
+  "until": "2026-12-08",
+  "note": "LA WR, IR"
+ },
+ "Tee Higgins": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "CIN WR, hamstring, DNP Wed, missed last week"
+ },
+ "Erick All Jr.": {
+  "status": "Out",
+  "until": "2027-02-15",
+  "note": "CIN TE, IR torn ACL"
+ },
+ "Harold Fannin Jr.": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "CLE TE, concussion protocol, DNP"
+ },
+ "Denzel Boston": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "CLE WR, quad, DNP"
+ },
+ "Malachi Corley": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "CLE WR, quad, DNP"
+ },
+ "Jayden Reed": {
+  "status": "Out",
+  "until": "2027-02-15",
+  "note": "GB WR, IR neck surgery"
+ },
+ "Darren Waller": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "CAR TE, knee, DNP"
+ },
+ "Xavier Legette": {
+  "status": "Out",
+  "until": "2026-12-31",
+  "note": "CAR WR, IR knee"
+ },
+ "Chuba Hubbard": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "CAR RB, DNP Wed"
+ },
+ "Josh Oliver": {
+  "status": "Out",
+  "until": "2027-02-15",
+  "note": "MIN TE, IR"
+ },
+ "Cole Kmet": {
+  "status": "Out",
+  "until": "2027-02-15",
+  "note": "CHI TE, IR knee"
+ },
+ "Colston Loveland": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "CHI TE, knee, week to week, DNP"
+ },
+ "Parker Washington": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "JAX WR, shoulder, DNP"
+ },
+ "Brenton Strange": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "JAX TE, concussion protocol, DNP"
+ },
+ "Bhayshul Tuten": {
+  "status": "Doubtful",
+  "until": "2026-12-08",
+  "note": "JAX RB, ankle/foot, DNP"
+ },
+ "Brian Robinson Jr.": {
+  "status": "Out",
+  "until": "2026-12-12",
+  "note": "ATL RB, IR hamstring"
+ },
+ "Jahan Dotson": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "ATL WR, hamstring, DNP"
+ },
+ "Antonio Williams": {
+  "status": "Out",
+  "until": "2026-12-21",
+  "note": "WAS WR, knee surgery"
+ },
+ "Terry McLaurin": {
+  "status": "Out",
+  "until": "2027-02-15",
+  "note": "WAS WR, IR patellar tendon"
+ },
+ "Jaylin Lane": {
+  "status": "Out",
+  "until": "2027-02-15",
+  "note": "WAS WR, IR ankle"
+ },
+ "Luke McCaffrey": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "WAS WR, neck, DNP"
+ },
+ "Stefon Diggs": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "WAS WR, DNP Wed"
+ },
+ "Wan'Dale Robinson": {
+  "status": "Out",
+  "until": "2027-02-15",
+  "note": "TEN WR, IR ankle"
+ },
+ "Tyjae Spears": {
+  "status": "Out",
+  "until": "2026-12-14",
+  "note": "TEN RB, IR knee"
+ },
+ "Chimere Dike": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "TEN WR, shoulder, DNP"
+ },
+ "Kayshon Boutte": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "HOU WR, hip, DNP"
+ },
+ "Jaylin Noel": {
+  "status": "Out",
+  "until": "2027-02-15",
+  "note": "HOU WR, IR toe"
+ },
+ "Michael Pittman Jr.": {
+  "status": "Out",
+  "until": "2026-12-31",
+  "note": "PIT WR, IR foot"
+ },
+ "Darnell Washington": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "PIT TE, DNP Wed"
+ },
+ "Jared Wayne": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "MIA WR, quad, DNP"
+ },
+ "Kenny Gainwell": {
+  "status": "Out",
+  "until": "2026-12-31",
+  "note": "TB RB, IR shoulder"
+ },
+ "Josh Palmer": {
+  "status": "Out",
+  "until": "2026-12-31",
+  "note": "BUF WR, IR hamstring"
+ },
+ "Caleb Lohner": {
+  "status": "Out",
+  "until": "2026-12-08",
+  "note": "DEN TE, IR foot"
+ },
+ "Jake Ferguson": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "DAL TE, knee, missed 3 games"
+ }
+}

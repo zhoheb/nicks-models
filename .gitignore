@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+data/*.sqlite
+data/odds_cache/
+data/models/
+data/*.joblib
+data/*.out
+data/*.log
+data/game_day_*
+data/snapshot/
+data/share/
+backup_*/
+.DS_Store

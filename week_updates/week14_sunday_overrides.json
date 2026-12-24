@@ -1,0 +1,293 @@
+{
+ "_updated": "2026-12-13, NFL Week 14 Sunday game-day statuses (NFL.com Friday report + Sunday morning news)",
+ "Michael Penix Jr.": {
+  "status": "Out",
+  "until": "2026-12-15",
+  "note": "ATL QB, IR shoulder"
+ },
+ "Lamar Jackson": {
+  "status": "Out",
+  "until": "2026-12-15",
+  "note": "BAL QB, IR"
+ },
+ "Tyler Shough": {
+  "status": "Out",
+  "until": "2026-12-15",
+  "note": "NO QB, shoulder"
+ },
+ "Malik Willis": {
+  "status": "Out",
+  "until": "2026-12-15",
+  "note": "MIA QB, groin"
+ },
+ "Jahmyr Gibbs": {
+  "status": "Out",
+  "until": "2026-12-15",
+  "note": "DET RB, ankle, reported out"
+ },
+ "D'Andre Swift": {
+  "status": "Out",
+  "until": "2026-12-15",
+  "note": "CHI RB, knee, reported out"
+ },
+ "Beaux Collins": {
+  "status": "Out",
+  "until": "2026-12-15",
+  "note": "ATL WR, concussion"
+ },
+ "Quinshon Judkins": {
+  "status": "Out",
+  "until": "2026-12-15",
+  "note": "CLE RB, concussion"
+ },
+ "Colston Loveland": {
+  "status": "Out",
+  "until": "2026-12-15",
+  "note": "CHI TE, knee"
+ },
+ "Hayden Large": {
+  "status": "Out",
+  "until": "2026-12-15",
+  "note": "CHI TE, abdomen"
+ },
+ "Skyy Moore": {
+  "status": "Out",
+  "until": "2026-12-15",
+  "note": "GB WR, rib"
+ },
+ "Kayshon Boutte": {
+  "status": "Out",
+  "until": "2026-12-15",
+  "note": "HOU WR, hip"
+ },
+ "Will Mallory": {
+  "status": "Out",
+  "until": "2026-12-15",
+  "note": "IND TE, hamstring"
+ },
+ "Seth McGowan": {
+  "status": "Out",
+  "until": "2026-12-15",
+  "note": "IND RB, hamstring"
+ },
+ "Parker Washington": {
+  "status": "Out",
+  "until": "2026-12-15",
+  "note": "JAX WR, shoulder"
+ },
+ "Kimani Vidal": {
+  "status": "Out",
+  "until": "2026-12-15",
+  "note": "LAC RB, knee"
+ },
+ "Jared Wayne": {
+  "status": "Out",
+  "until": "2026-12-15",
+  "note": "MIA WR, quad"
+ },
+ "Barion Brown": {
+  "status": "Out",
+  "until": "2026-12-15",
+  "note": "NO WR, knee"
+ },
+ "CJ Donaldson": {
+  "status": "Out",
+  "until": "2026-12-15",
+  "note": "NO RB, knee"
+ },
+ "Dallas Goedert": {
+  "status": "Out",
+  "until": "2026-12-15",
+  "note": "PHI TE, shoulder"
+ },
+ "Luke McCaffrey": {
+  "status": "Out",
+  "until": "2026-12-15",
+  "note": "WAS WR, neck"
+ },
+ "Antonio Williams": {
+  "status": "Out",
+  "until": "2026-12-15",
+  "note": "WAS WR, knee"
+ },
+ "Brandon Aiyuk": {
+  "status": "Out",
+  "until": "2026-12-15",
+  "note": "WAS WR, not active"
+ },
+ "Rashod Bateman": {
+  "status": "Doubtful",
+  "until": "2026-12-15",
+  "note": "BAL WR, illness"
+ },
+ "Ollie Gordon II": {
+  "status": "Doubtful",
+  "until": "2026-12-15",
+  "note": "MIA RB, ankle"
+ },
+ "Ollie Gordon": {
+  "status": "Doubtful",
+  "until": "2026-12-15",
+  "note": "MIA RB, ankle"
+ },
+ "Kyle Pitts": {
+  "status": "Questionable",
+  "until": "2026-12-15",
+  "note": "ATL TE, foot"
+ },
+ "Darren Waller": {
+  "status": "Questionable",
+  "until": "2026-12-15",
+  "note": "CAR TE, knee"
+ },
+ "Feleipe Franks": {
+  "status": "Questionable",
+  "until": "2026-12-15",
+  "note": "CAR TE, wrist"
+ },
+ "Isiah Pacheco": {
+  "status": "Questionable",
+  "until": "2026-12-15",
+  "note": "DET RB, back (elevated, may start if Gibbs out)"
+ },
+ "Tank Dell": {
+  "status": "Questionable",
+  "until": "2026-12-15",
+  "note": "HOU WR, shoulder"
+ },
+ "Andrew Ogletree": {
+  "status": "Questionable",
+  "until": "2026-12-15",
+  "note": "IND TE, knee"
+ },
+ "Bhayshul Tuten": {
+  "status": "Questionable",
+  "until": "2026-12-15",
+  "note": "JAX RB, ankle (Monday)"
+ },
+ "Theo Wease Jr.": {
+  "status": "Questionable",
+  "until": "2026-12-15",
+  "note": "LAC WR, groin"
+ },
+ "Tre Harris": {
+  "status": "Questionable",
+  "until": "2026-12-15",
+  "note": "LAC WR, back"
+ },
+ "Tank Bigsby": {
+  "status": "Questionable",
+  "until": "2026-12-15",
+  "note": "PHI RB, abdomen"
+ },
+ "Mike Evans": {
+  "status": "Questionable",
+  "until": "2026-12-15",
+  "note": "SF WR, Achilles, expected to play"
+ },
+ "Deebo Samuel": {
+  "status": "Questionable",
+  "until": "2026-12-15",
+  "note": "SF WR, shoulder, likely to play"
+ },
+ "Deebo Samuel Sr.": {
+  "status": "Questionable",
+  "until": "2026-12-15",
+  "note": "SF WR, shoulder, likely to play"
+ },
+ "Chris Godwin": {
+  "status": "Questionable",
+  "until": "2026-12-15",
+  "note": "TB WR, shoulder"
+ },
+ "Chris Godwin Jr.": {
+  "status": "Questionable",
+  "until": "2026-12-15",
+  "note": "TB WR, shoulder"
+ },
+ "Tyrone Tracy Jr.": {
+  "status": "Questionable",
+  "until": "2026-12-15",
+  "note": "NYG RB, hamstring"
+ },
+ "Denzel Boston": {
+  "status": "Questionable",
+  "until": "2026-12-15",
+  "note": "CLE WR, likely to play"
+ },
+ "Joe Burrow": {
+  "status": "Active",
+  "until": "2026-12-15",
+  "note": "CIN QB, plays"
+ },
+ "Tee Higgins": {
+  "status": "Active",
+  "until": "2026-12-15",
+  "note": "CIN WR, hamstring, returns"
+ },
+ "Cam Skattebo": {
+  "status": "Active",
+  "until": "2026-12-15",
+  "note": "NYG RB, calf, returns"
+ },
+ "Brock Bowers": {
+  "status": "Active",
+  "until": "2026-12-15",
+  "note": "LV TE, ankle, expected to play"
+ },
+ "Josh Jacobs": {
+  "status": "Active",
+  "until": "2026-12-15",
+  "note": "GB RB, finger/ankle, expected to play"
+ },
+ "Rico Dowdle": {
+  "status": "Active",
+  "until": "2026-12-15",
+  "note": "PIT RB, on track for Monday"
+ },
+ "Brenton Strange": {
+  "status": "Active",
+  "until": "2026-12-15",
+  "note": "JAX TE, expected to play Monday"
+ },
+ "Jerry Jeudy": {
+  "status": "Active",
+  "until": "2026-12-15",
+  "note": "CLE WR, off injury report"
+ },
+ "DeVonta Smith": {
+  "status": "Active",
+  "until": "2026-12-15",
+  "note": "PHI WR, plays"
+ },
+ "Kyren Williams": {
+  "status": "Active",
+  "until": "2026-12-15",
+  "note": "LA RB, plays"
+ },
+ "Malik Nabers": {
+  "status": "Active",
+  "until": "2026-12-15",
+  "note": "NYG WR, plays"
+ },
+ "Jayden Daniels": {
+  "status": "Active",
+  "until": "2026-12-15",
+  "note": "WAS QB, expected to play"
+ },
+ "Christian Watson": {
+  "status": "Active",
+  "until": "2026-12-15",
+  "note": "GB WR, expected to play"
+ },
+ "Matthew Golden": {
+  "status": "Active",
+  "until": "2026-12-15",
+  "note": "GB WR, expected to play"
+ },
+ "J.K. Dobbins": {
+  "status": "Active",
+  "until": "2026-12-15",
+  "note": "JAX RB, active Monday"
+ }
+}

@@ -1,0 +1,223 @@
+{
+ "_updated": "2026-12-17, NFL Week 15: Thursday game statuses (SF@LAC) + Wednesday practice reports (DNP = Questionable) + news",
+ "Kimani Vidal": {
+  "status": "Out",
+  "until": "2026-12-18",
+  "note": "LAC RB, knee, ruled out Thu"
+ },
+ "Tre Harris": {
+  "status": "Questionable",
+  "until": "2026-12-18",
+  "note": "LAC WR, back"
+ },
+ "Deebo Samuel Sr.": {
+  "status": "Questionable",
+  "until": "2026-12-18",
+  "note": "SF WR, shoulder"
+ },
+ "Mike Evans": {
+  "status": "Questionable",
+  "until": "2026-12-18",
+  "note": "SF WR, Achilles"
+ },
+ "Tyler Shough": {
+  "status": "Out",
+  "until": "2026-12-22",
+  "note": "NO QB, shoulder, out for week 15"
+ },
+ "Michael Penix Jr.": {
+  "status": "Out",
+  "until": "2026-12-22",
+  "note": "ATL QB, IR"
+ },
+ "Lamar Jackson": {
+  "status": "Out",
+  "until": "2026-12-22",
+  "note": "BAL QB, IR"
+ },
+ "Drake Maye": {
+  "status": "Out",
+  "until": "2026-12-22",
+  "note": "NE QB, fibula"
+ },
+ "A.J. Brown": {
+  "status": "Out",
+  "until": "2026-12-22",
+  "note": "NE WR, hamstring, out for season"
+ },
+ "Colston Loveland": {
+  "status": "Out",
+  "until": "2026-12-22",
+  "note": "CHI TE, MCL sprain, expected to miss"
+ },
+ "Tucker Kraft": {
+  "status": "Out",
+  "until": "2026-12-22",
+  "note": "GB TE, IR knee (MCL)"
+ },
+ "Davante Adams": {
+  "status": "Out",
+  "until": "2026-12-22",
+  "note": "LA WR, IR"
+ },
+ "Dyami Brown": {
+  "status": "Out",
+  "until": "2026-12-22",
+  "note": "WAS WR, knee sprain, possibly season"
+ },
+ "Jalen Hurts": {
+  "status": "Out",
+  "until": "2027-01-11",
+  "note": "PHI QB, out for season"
+ },
+ "Trevor Lawrence": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "JAX QB, concussion protocol, DNP Wed"
+ },
+ "Malik Willis": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "MIA QB, groin, limited; McCord expected to start"
+ },
+ "Devontez Walker": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "BAL WR, knee, DNP Wed"
+ },
+ "Keleki Latu": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "BUF TE, thumb, DNP Wed"
+ },
+ "Darren Waller": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "CAR TE, knee, DNP Wed"
+ },
+ "Feleipe Franks": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "CAR TE, wrist, DNP Wed"
+ },
+ "Quinshon Judkins": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "CLE RB, concussion protocol, DNP Wed"
+ },
+ "Denzel Boston": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "CLE WR, concussion, DNP Wed"
+ },
+ "KaVontae Turpin": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "DAL WR, toe, DNP Wed"
+ },
+ "Sione Vaki": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "DET RB, concussion, DNP Wed"
+ },
+ "Marlin Klein": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "HOU TE, concussion, DNP Wed"
+ },
+ "Seth McGowan": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "IND RB, hamstring, DNP Wed"
+ },
+ "Andrew Ogletree": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "IND TE, knee, DNP Wed"
+ },
+ "Will Mallory": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "IND TE, hamstring, DNP Wed"
+ },
+ "Ashton Dulin": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "IND WR, toe, DNP Wed"
+ },
+ "Jack Bech": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "LV WR, concussion, DNP Wed"
+ },
+ "Ollie Gordon II": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "MIA RB, ankle, DNP Wed"
+ },
+ "T.J. Hockenson": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "MIN TE, chest/illness, DNP Wed"
+ },
+ "Barion Brown": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "NO WR, knee, DNP Wed"
+ },
+ "Darnell Mooney": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "NYG WR, knee, DNP Wed"
+ },
+ "Darius Cooper": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "PHI WR, knee, DNP Wed"
+ },
+ "Bucky Irving": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "TB RB, ankle, DNP Wed"
+ },
+ "Tony Pollard": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "TEN RB, ankle, DNP Wed"
+ },
+ "Rachaad White": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "WAS RB, illness, DNP Wed"
+ },
+ "Jahmyr Gibbs": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "DET RB, ankle, limited; expected back"
+ },
+ "TreVeyon Henderson": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "NE RB, illness, Vrabel: has a chance to play"
+ },
+ "Alec Pierce": {
+  "status": "Out",
+  "until": "2026-12-22",
+  "note": "IND WR, heel, won't practice this week (Steichen)"
+ },
+ "D'Andre Swift": {
+  "status": "Active",
+  "until": "2026-12-22",
+  "note": "CHI RB, full practice Wed (clears week 14 Out)"
+ },
+ "Kayshon Boutte": {
+  "status": "Active",
+  "until": "2026-12-22",
+  "note": "HOU WR, full practice Wed (clears week 14 Out)"
+ },
+ "Parker Washington": {
+  "status": "Active",
+  "until": "2026-12-22",
+  "note": "JAX WR, expected back from shoulder"
+ }
+}

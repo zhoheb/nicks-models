@@ -1,0 +1,19 @@
+.bb-form{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:flex-end}
+.bb-form label{display:flex;flex-direction:column;gap:4px;font-size:10px;color:#8291a7}
+.bb-form input,.bb-form select{background:#101928;border:1px solid #27334a;color:#edf3fb;border-radius:6px;padding:6px 8px;font-size:12px;width:110px}
+.bb-form label.bb-check{flex-direction:row;align-items:center}.bb-form label.bb-check input{width:auto}
+#bbbooks{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:8px}#bbbooks label{font-size:11px;color:#c3cede}
+.bb-v{display:inline-block;padding:2px 7px;border-radius:4px;font-size:10px}.bb-BET{background:#1f6b3a;color:#fff}.bb-LEAN{background:#5c5317;color:#fff}
+.bb-lean td{opacity:.75}
+.bb-tag{display:inline-block;padding:0 5px;border-radius:4px;font-size:9px;background:#203450;color:#9cc7ff;margin:1px 0}
+.bb-warn{color:#ffb86b}
+.bb-up{color:#58da8c}.bb-down{color:#ff7b7b}
+.bb-grade{display:inline-block;min-width:34px;text-align:center;padding:3px 6px;border-radius:6px;font-weight:900;font-size:14px;margin-bottom:4px}.bb-grade small{font-size:9px;opacity:.7}.bb-g5{background:#1f8a4a;color:#fff}.bb-g4{background:#3f7d2a;color:#fff}.bb-g3{background:#6b6a1f;color:#fff}.bb-g2{background:#7a4a1c;color:#fff}.bb-g1{background:#6b2424;color:#fff}
+.rc-grades{display:grid;grid-template-columns:repeat(6,1fr);gap:9px;margin:12px 0}
+.rc-card{background:#0d1625;border:1px solid #202c41;border-radius:10px;padding:12px;display:flex;flex-direction:column;gap:4px}
+.rc-card>b{font-size:20px}.rc-card span{font-size:11px;color:#c6d1df}.rc-card small{font-size:10px;color:#748298}.rc-all{border-color:#3a4d6b}
+.rcf{border:1px solid #27334a;background:#101928;color:#91a0b5;border-radius:7px;padding:8px 11px;font-size:10px;cursor:pointer}.rcf.active{background:#edf3fb;color:#09111d;font-weight:800}
+.rcfix{background:#101928;color:#edf3fb;border:1px solid #27334a;border-radius:5px;font-size:11px}
+@media(max-width:850px){.rc-grades{grid-template-columns:repeat(3,1fr)}}@media(max-width:560px){.rc-grades{grid-template-columns:repeat(2,1fr)}}
+.bb-tier td{background:rgba(255,255,255,.04);padding-top:14px!important;padding-bottom:10px!important;border-top:2px solid rgba(255,255,255,.12)}
+.bb-tier small{opacity:.7;margin-left:6px}

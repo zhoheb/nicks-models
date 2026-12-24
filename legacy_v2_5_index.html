@@ -1,0 +1,102 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NFL Edge Model V2</title><link rel="stylesheet" href="styles.css"></head><body>
+<header><div><h1>NFL Edge Model</h1><p>Historical trends + injuries + market movement + value detection</p></div><div class="badge">MODEL V2.1 • RESEARCH ENGINE</div></header>
+<main>
+<section class="hero"><div><h2>Value Finder</h2><p>Find teams the market may be underrating — without treating every underdog as value.</p></div><button id="refresh">Recalculate board</button></section>
+<div class="notice"><b>Development mode:</b> current lines/injuries below are research inputs. Model probabilities remain illustrative until the historical walk-forward model is trained. V2.1 now separates verified market/injury facts from model-development estimates.</div>
+<section class="cards"><div class="card"><span>Games tracked</span><strong id="games">0</strong></div><div class="card"><span>Markets tracked</span><strong id="markets">0</strong></div><div class="card"><span>Value candidates</span><strong id="edges">0</strong></div><div class="card"><span>Model status</span><strong class="yellow">TRAINING</strong></div></section>
+<nav class="tabs"><button class="tab active" data-tab="value">Value Board</button><button class="tab" data-tab="injuries">Injury Engine</button><button class="tab" data-tab="trends">Historical Signals</button><button class="tab" data-tab="lab">Model Lab</button><button class="tab" data-tab="backtest">Backtest</button></nav>
+<div id="value" class="tabpage active">
+<section class="panel"><div class="panel-head"><h2>Underrated / Value Watchlist</h2><span>Current market + context</span></div><div class="table-wrap"><table><thead><tr><th>Matchup</th><th>Market</th><th>Open</th><th>Current</th><th>Key adjustment</th><th>Value signal</th><th>Status</th></tr></thead><tbody id="valueTable"></tbody></table></div></section>
+<section class="grid"><div class="panel"><div class="panel-head"><h2>Selected Game Breakdown</h2><span>Why it is on the watchlist</span></div><div id="breakdown"></div></div><div class="panel"><div class="panel-head"><h2>Value Rules</h2><span>What the engine looks for</span></div><ul class="rules"><li>QB/injury changes vs how far the market already moved.</li><li>Opening line → current line and key-number movement.</li><li>EPA, success rate, explosive plays and opponent-adjusted efficiency.</li><li>Recent results vs underlying performance to find overreaction.</li><li>Rest, travel, home field, weather and matchup-specific strengths.</li><li>PASS when the market appears to have fully priced the information.</li></ul></div></section>
+</div>
+<div id="injuries" class="tabpage"><section class="panel"><div class="panel-head"><h2>Injury Adjustment Engine</h2><span>Availability → role → team impact</span></div><div class="table-wrap"><table><thead><tr><th>Team</th><th>Player</th><th>Pos</th><th>Status</th><th>Replacement</th><th>Impact</th><th>Model treatment</th></tr></thead><tbody id="injuryTable"></tbody></table></div></section><section class="panel"><div class="panel-head"><h2>How injuries enter the model</h2><span>Not all injuries are equal</span></div><div class="pipeline"><b>Player status</b><i>→</i><b>Replacement quality</b><i>→</i><b>Usage / efficiency change</b><i>→</i><b>Team EPA adjustment</b><i>→</i><b>Fair spread / total</b></div></section></div>
+<div id="trends" class="tabpage"><section class="panel"><div class="panel-head"><h2>Historical / Predictive Signal Library</h2><span>Pregame-only features</span></div><div class="table-wrap"><table><thead><tr><th>Signal</th><th>Window</th><th>Why it matters</th><th>Leakage rule</th></tr></thead><tbody id="trendTable"></tbody></table></div></section></div>
+<div id="lab" class="tabpage"><section class="grid"><div class="panel"><div class="panel-head"><h2>Regression Engine</h2><span>Baseline architecture</span></div><div class="formula">Fair Margin = β₀ + β₁(EPA Diff) + β₂(Success Rate Diff) + β₃(Pass EPA Diff) + β₄(QB Adj.) + β₅(Injury Adj.) + β₆(Rest/Home) + β₇(Market Prior) + …</div><p class="muted">Linear/Ridge regression predicts margin and total. Logistic regression estimates win probability. Gradient boosting is tested only if it improves walk-forward calibration and error.</p></div><div class="panel"><div class="panel-head"><h2>Feature Families</h2><span>Planned weighting learned from data</span></div><div id="features"></div></div></section><section class="panel"><div class="panel-head"><h2>Full Pipeline</h2><span>V2.1 architecture</span></div><div class="pipeline"><b>Historical NFL data</b><i>→</i><b>Rolling team/player features</b><i>→</i><b>Injury adjustments</b><i>→</i><b>Regression / ML</b><i>→</i><b>Simulation</b><i>→</i><b>Market/no-vig</b><i>→</i><b>Value score</b><i>→</i><b>Backtest</b></div></section></div>
+<div id="backtest" class="tabpage"><section class="panel"><div class="panel-head"><h2>Walk-Forward Backtest</h2><span>Awaiting trained historical run</span></div><div class="metrics"><div><span>Bets</span><strong>—</strong></div><div><span>ATS / ML hit</span><strong>—</strong></div><div><span>ROI</span><strong>—</strong></div><div><span>CLV</span><strong>—</strong></div><div><span>Brier</span><strong>—</strong></div></div><p class="muted spacer">No fake performance numbers. These populate only after the historical model is trained and tested chronologically.</p></section><section class="panel"><div class="panel-head"><h2>Validation Plan</h2><span>Walk-forward only</span></div><div class="timeline"><div><b>Train</b><span>2019–2023</span></div><div><b>Validate</b><span>2024</span></div><div><b>Test</b><span>2025</span></div><div><b>Forward</b><span>2026</span></div></div></section></div>
+<footer class="muted">Research snapshot: Sep. 25, 2026. Current examples must be refreshed before wagering because odds and injury reports move.</footer>
+
+
+
+
+<section class="panel" id="upsetContext">
+ <div class="panel-head"><div><h2>Upset Context Layer</h2><span>Duke Sports Analytics research variables + our football-efficiency model</span></div><span class="dev-tag">V2.5</span></div>
+ <p class="anya-explainer">This layer adds pregame contextual variables from Jack Miller's NFL upset research. It complements — rather than replaces — ANY/A, EPA, success rate, QB/injuries and market-dislocation features.</p>
+ <div class="signal-grid upset-grid">
+  <div><span>Underdog location</span><strong>Home / Away</strong><small>NEW</small></div>
+  <div><span>Surface</span><strong>Grass / Turf</strong><small>NEW</small></div>
+  <div><span>Environment</span><strong>Outdoor / Dome</strong><small>NEW</small></div>
+  <div><span>Season timing</span><strong>Week 14+</strong><small>NEW</small></div>
+  <div><span>Opponent climate type</span><strong>Cold / Dome / Normal</strong><small>NEW</small></div>
+  <div><span>Late season × dome opp.</span><strong>Interaction</strong><small>NEW</small></div>
+  <div><span>Playoff</span><strong>Yes / No</strong><small>NEW</small></div>
+  <div><span>Closing spread size</span><strong>Dog points</strong><small>EXPANDED</small></div>
+  <div><span>Divisional</span><strong>Tracked / test weight</strong><small>TEST</small></div>
+  <div><span>Kickoff/day</span><strong>Tracked / test weight</strong><small>TEST</small></div>
+ </div>
+ <div class="method-grid">
+  <div><strong>Context model</strong><p>Logistic upset probability from only information known before kickoff: spread, venue/surface, season timing, opponent climate/stadium type and interactions.</p></div>
+  <div><strong>Football model</strong><p>ANY/A, EPA/play, success rate, explosive plays, pressure, QB, injuries, opponent strength, rest and other rolling pregame efficiency.</p></div>
+  <div><strong>Market model</strong><p>Opening/current line, implied/no-vig probability, bet % vs money %, reverse movement and closing-line comparison.</p></div>
+  <div><strong>Ensemble</strong><p>Context + football + market are backtested separately, then combined only when out-of-sample performance improves. No factor receives a permanent weight just because it was significant in one historical study.</p></div>
+ </div>
+ <p class="model-note">Research guardrail: the Duke study used 5,827 games dating to 2000 and closing-line underdogs. We will reproduce these variables on our own historical sample and validate them chronologically before allowing them to affect a live bet rating.</p>
+</section>
+
+<section class="panel" id="dislocationEngine">
+  <div class="panel-head">
+    <div>
+      <h2>Undervalued Team / Market Dislocation Engine</h2>
+      <span>Find good teams the market may be pricing too cheaply — especially underdogs and plus-money sides</span>
+    </div>
+    <span class="dev-tag">V2.4</span>
+  </div>
+
+  <div class="dislocation-summary">
+    <div><span>Primary objective</span><strong>PRICE ERROR, NOT FAVORITES</strong></div>
+    <div><span>Dog boost</span><strong>+Money / points prioritized</strong></div>
+    <div><span>Required confirmation</span><strong>Multiple independent signals</strong></div>
+  </div>
+
+  <div class="market-tabs dislocation-tabs" role="tablist" aria-label="Dislocation views">
+    <button class="dislocation-tab active" data-view="undervalued">Undervalued</button>
+    <button class="dislocation-tab" data-view="dogs">Live Dogs +Money</button>
+    <button class="dislocation-tab" data-view="overrated">Overrated Favorites</button>
+    <button class="dislocation-tab" data-view="method">Scoring Method</button>
+  </div>
+  <div id="dislocationContent"></div>
+  <p class="model-note">V2.4 separates the market price from team quality. Fair-line/probability fields remain TRAINING until the historical model is fitted; the site will not manufacture those values.</p>
+</section>
+
+<section class="panel market-board" id="allMarkets">
+ <div class="panel-head"><div><h2>Full Week 3 Market Board</h2><span>Every remaining game • market snapshot • research tabs</span></div><span class="dev-tag">V2.3</span></div>
+ <div class="market-tabs" role="tablist" aria-label="Bet markets">
+  <button class="market-tab active" data-market="moneyline">Moneylines</button>
+  <button class="market-tab" data-market="spread">Spreads</button>
+  <button class="market-tab" data-market="teamtotal">Team Totals</button>
+  <button class="market-tab" data-market="props">Player Props + Odds</button>
+ </div>
+ <div id="marketContent"></div>
+ <p class="model-note">Odds move. Moneyline/spread/total values are a current research snapshot. Team-total and player-prop rows marked MODEL WATCH are candidates for the data engine, not invented sportsbook prices. Verify an available price before betting.</p>
+</section>
+
+<section class="panel anya-panel" id="anya">
+  <div class="panel-head"><div><h2>ANY/A Matchup Engine</h2><span>Adjusted Net Yards per Pass Attempt • passing-efficiency signal</span></div><span class="dev-tag">MODEL INPUT</span></div>
+  <div class="anya-explainer">
+    <div><strong>Why it matters</strong><p>ANY/A combines passing yards, touchdowns, interceptions, sacks and sack yardage. We track the pregame differential rather than relying on raw passing yards or team record.</p></div>
+    <div class="formula">ANY/A = (Pass Yds + 20×TD − 45×INT − Sack Yds) ÷ (Attempts + Sacks)</div>
+  </div>
+  <div class="table-wrap"><table><thead><tr><th>Matchup</th><th>Off. ANY/A</th><th>Opp. ANY/A Allowed</th><th>Matchup Diff.</th><th>Net ANY/A Edge</th><th>Signal</th></tr></thead><tbody id="anyaTable"></tbody></table></div>
+  <div class="signal-grid">
+    <div><span>Season ANY/A</span><strong>Tracked</strong></div><div><span>Last 3</span><strong>Tracked</strong></div>
+    <div><span>Last 5</span><strong>Tracked</strong></div><div><span>Opponent adjusted</span><strong>Planned</strong></div>
+    <div><span>QB-specific</span><strong>Planned</strong></div><div><span>ANY/A vs spread</span><strong>Backtest</strong></div>
+  </div>
+  <p class="model-note">Values shown in this module are illustrative until the historical pipeline supplies trained pregame features.</p>
+</section>
+<section class="panel" id="upsetScanner">
+  <div class="panel-head"><h2>Live Dog / Value Scanner</h2><span>ANY/A + EPA + injuries + betting splits + line movement</span></div>
+  <div class="table-wrap"><table><thead><tr><th>Team</th><th>Market</th><th>ANY/A Edge</th><th>EPA</th><th>Injury/QB</th><th>Money−Bets</th><th>Line Move</th><th>Status</th></tr></thead><tbody id="dogScanner"></tbody></table></div>
+  <p class="model-note">Scanner entries demonstrate the scoring framework and are not validated betting recommendations.</p>
+</section>
+
+</main><script src="app.js"></script></body></html>

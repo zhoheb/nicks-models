@@ -1,0 +1,263 @@
+{
+ "_updated": "2026-12-19, NFL Week 15 final Friday game statuses (nflverse/NFL.com) + news. KC/NE Monday report not out yet.",
+ "Teagan Quitoriano": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "ARI TE, hamstring, Friday report"
+ },
+ "Jeremiyah Love": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "ARI RB, ankle, Friday report"
+ },
+ "Carson Beck": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "ARI QB, back, Friday report"
+ },
+ "Brian Robinson": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "ATL RB, hamstring, Friday report"
+ },
+ "Devontez Walker": {
+  "status": "Out",
+  "until": "2026-12-22",
+  "note": "BAL WR, knee, Friday report"
+ },
+ "Keleki Latu": {
+  "status": "Out",
+  "until": "2026-12-22",
+  "note": "BUF TE, thumb, Friday report"
+ },
+ "Darren Waller": {
+  "status": "Doubtful",
+  "until": "2026-12-22",
+  "note": "CAR TE, knee, Friday report"
+ },
+ "Feleipe Franks": {
+  "status": "Out",
+  "until": "2026-12-22",
+  "note": "CAR TE, wrist, Friday report"
+ },
+ "Colston Loveland": {
+  "status": "Out",
+  "until": "2026-12-22",
+  "note": "CHI TE, knee, Friday report"
+ },
+ "Hayden Large": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "CHI TE, abdomen, Friday report"
+ },
+ "Samaje Perine": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "CIN RB, hip, Friday report"
+ },
+ "Quinshon Judkins": {
+  "status": "Out",
+  "until": "2026-12-22",
+  "note": "CLE RB, concussion, Friday report"
+ },
+ "Denzel Boston": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "CLE WR, concussion, Friday report"
+ },
+ "KaVontae Turpin": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "DAL WR, toe, Friday report"
+ },
+ "Jake Ferguson": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "DAL TE, knee, Friday report"
+ },
+ "DeAndre Carter": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "DET WR, abdomen, Friday report"
+ },
+ "Isiah Pacheco": {
+  "status": "Out",
+  "until": "2026-12-22",
+  "note": "DET RB, ankle, Friday report"
+ },
+ "Sione Vaki": {
+  "status": "Out",
+  "until": "2026-12-22",
+  "note": "DET RB, concussion, Friday report"
+ },
+ "Skyy Moore": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "GB WR, rib, Friday report"
+ },
+ "Marlin Klein": {
+  "status": "Out",
+  "until": "2026-12-22",
+  "note": "HOU TE, concussion, Friday report"
+ },
+ "Andrew Ogletree": {
+  "status": "Out",
+  "until": "2026-12-22",
+  "note": "IND TE, knee, Friday report"
+ },
+ "Will Mallory": {
+  "status": "Out",
+  "until": "2026-12-22",
+  "note": "IND TE, hamstring, Friday report"
+ },
+ "Trevor Lawrence": {
+  "status": "Out",
+  "until": "2026-12-22",
+  "note": "JAX QB, concussion, Friday report"
+ },
+ "Jack Bech": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "LV WR, concussion, Friday report"
+ },
+ "Malik Willis": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "MIA QB, groin, Friday report"
+ },
+ "Ollie Gordon II": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "MIA RB, ankle, Friday report"
+ },
+ "T.J. Hockenson": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "MIN TE, chest, Friday report"
+ },
+ "Tyler Shough": {
+  "status": "Out",
+  "until": "2026-12-22",
+  "note": "NO QB, shoulder, Friday report"
+ },
+ "Barion Brown": {
+  "status": "Out",
+  "until": "2026-12-22",
+  "note": "NO WR, knee, Friday report"
+ },
+ "Darnell Mooney": {
+  "status": "Out",
+  "until": "2026-12-22",
+  "note": "NYG WR, knee, Friday report"
+ },
+ "Dallas Goedert": {
+  "status": "Out",
+  "until": "2026-12-22",
+  "note": "PHI TE, shoulder, Friday report"
+ },
+ "Darius Cooper": {
+  "status": "Out",
+  "until": "2026-12-22",
+  "note": "PHI WR, knee, Friday report"
+ },
+ "Zach Charbonnet": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "SEA RB, knee, Friday report"
+ },
+ "Bucky Irving": {
+  "status": "Out",
+  "until": "2026-12-22",
+  "note": "TB RB, ankle, Friday report"
+ },
+ "Dyami Brown": {
+  "status": "Out",
+  "until": "2026-12-22",
+  "note": "WAS WR, knee, Friday report"
+ },
+ "Antonio Williams": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "WAS WR, knee, Friday report"
+ },
+ "Jahmyr Gibbs": {
+  "status": "Active",
+  "until": "2026-12-22",
+  "note": "DET RB, no game status on final report"
+ },
+ "Tony Pollard": {
+  "status": "Active",
+  "until": "2026-12-22",
+  "note": "TEN RB, no game status on final report"
+ },
+ "Rachaad White": {
+  "status": "Active",
+  "until": "2026-12-22",
+  "note": "WAS RB, no game status on final report"
+ },
+ "Seth McGowan": {
+  "status": "Active",
+  "until": "2026-12-22",
+  "note": "IND RB, no game status on final report"
+ },
+ "Ashton Dulin": {
+  "status": "Active",
+  "until": "2026-12-22",
+  "note": "IND WR, no game status on final report"
+ },
+ "Parker Washington": {
+  "status": "Active",
+  "until": "2026-12-22",
+  "note": "JAX WR, no game status on final report"
+ },
+ "D'Andre Swift": {
+  "status": "Active",
+  "until": "2026-12-22",
+  "note": "CHI RB, no game status on final report"
+ },
+ "Kayshon Boutte": {
+  "status": "Active",
+  "until": "2026-12-22",
+  "note": "HOU WR, no game status on final report"
+ },
+ "Michael Penix Jr.": {
+  "status": "Out",
+  "until": "2026-12-22",
+  "note": "ATL QB, IR"
+ },
+ "Lamar Jackson": {
+  "status": "Out",
+  "until": "2026-12-22",
+  "note": "BAL QB, IR"
+ },
+ "Drake Maye": {
+  "status": "Out",
+  "until": "2026-12-22",
+  "note": "NE QB, fibula"
+ },
+ "A.J. Brown": {
+  "status": "Out",
+  "until": "2026-12-22",
+  "note": "NE WR, out for season"
+ },
+ "Tucker Kraft": {
+  "status": "Out",
+  "until": "2026-12-22",
+  "note": "GB TE, IR"
+ },
+ "Davante Adams": {
+  "status": "Out",
+  "until": "2026-12-22",
+  "note": "LA WR, IR"
+ },
+ "Alec Pierce": {
+  "status": "Out",
+  "until": "2026-12-22",
+  "note": "IND WR, heel"
+ },
+ "TreVeyon Henderson": {
+  "status": "Questionable",
+  "until": "2026-12-22",
+  "note": "NE RB, illness; Monday report pending"
+ }
+}

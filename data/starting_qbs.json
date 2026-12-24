@@ -1,0 +1,15 @@
+{
+ "_how_to": "One line per team whose starting QB is NOT the usual guy. points_worse = how many points worse the team is with this QB than with the usual starter. \"unsettled\": true = starter not confirmed yet, so the model skips that team's passing and receiving props until you set it false or remove the line. Entries stop counting after 'until'.",
+ "_updated": "2026-12-24 (NFL Week 16, Thursday). JAX (Lawrence back, full practice) and MIA (Willis starts) removed.",
+ "PHI": {"starter": "Tanner McKee", "replaces": "Jalen Hurts", "points_worse": 3.5, "until": "2027-01-11", "note": "Hurts out for season; Milton (high ankle) Out, likely season. McKee starts tonight vs HOU."},
+ "PIT": {"starter": "Will Howard", "replaces": "Aaron Rodgers", "points_worse": 3.0, "until": "2026-12-29", "note": "Rudolph (hamstring) out multiple weeks. Howard starts vs CAR."},
+ "ATL": {"starter": "Daniel Jones", "replaces": "Michael Penix Jr.", "points_worse": 1.5, "until": "2026-12-29", "note": "Penix IR. Falcons switched from Dalton to Jones vs TB."},
+ "ARI": {"starter": "Carson Beck", "replaces": "Jacoby Brissett", "points_worse": 3.5, "until": "2026-12-29", "note": "Slovis injured (DNP Wed), Beck expected to start at NO."},
+ "BAL": {"starter": "Jacoby Brissett", "replaces": "Lamar Jackson", "points_worse": 4.5, "until": "2026-12-29", "note": "Jackson IR. Brissett vs CLE."},
+ "NO": {"starter": "Spencer Rattler", "replaces": "Tyler Shough", "points_worse": 2.0, "until": "2026-12-29", "note": "Shough DNP Wed. Rattler vs ARI."},
+ "CLE": {"starter": "Shedeur Sanders", "replaces": "Deshaun Watson", "points_worse": 3.0, "until": "2026-12-31", "note": "Watson IR. Sanders at BAL."},
+ "IND": {"starter": "Anthony Richardson", "replaces": "Daniel Jones", "points_worse": 1.5, "until": "2026-12-29", "note": "Richardson vs CIN (Sat)."},
+ "LV": {"starter": "Fernando Mendoza", "replaces": "Kirk Cousins", "points_worse": 1.0, "until": "2026-12-29", "note": "Mendoza vs TEN."},
+ "NE": {"starter": "Tommy DeVito", "replaces": "Drake Maye", "points_worse": 5.0, "until": "2026-12-29", "note": "Maye remains out week 16. DeVito (limited Wed) at NYJ."},
+ "MIN": {"starter": "Kirk Cousins", "replaces": "Kyler Murray", "points_worse": 0.5, "until": "2026-12-29", "note": "Cousins expected vs WAS (Sat). Wentz limited Wed. Re-check Friday."}
+}

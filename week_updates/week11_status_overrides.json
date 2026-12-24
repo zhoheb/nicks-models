@@ -1,0 +1,84 @@
+{
+  "_how_to": "\"Player Name\": \"Out\" or \"Active\", or {\"status\": \"Out\", \"until\": \"2026-11-22\"} so it switches off after that date. Your call beats the injury report.",
+  "_updated": "2026-11-22, NFL Week 11 final injury report",
+  "Carson Beck": {
+    "status": "Out",
+    "until": "2026-11-22",
+    "note": "backup today; Josh Johnson starts (Beck questionable, back)"
+  },
+  "Kyler Murray": {
+    "status": "Out",
+    "until": "2026-11-22",
+    "note": "hamstring"
+  },
+  "Joe Fagnano": {
+    "status": "Out",
+    "until": "2026-11-22",
+    "note": "backup"
+  },
+  "Jacoby Brissett": {
+    "status": "Out",
+    "until": "2026-11-22",
+    "note": "backup; Huntley starts"
+  },
+  "Dalton Kincaid": {
+    "status": "Doubtful",
+    "until": "2026-11-23",
+    "note": "BUF TE, thumb"
+  },
+  "Andrei Iosivas": {
+    "status": "Doubtful",
+    "until": "2026-11-23",
+    "note": "CIN WR, thumb"
+  },
+  "Jake Ferguson": {
+    "status": "Out",
+    "until": "2026-11-23",
+    "note": "DAL TE, knee"
+  },
+  "Jonathan Mingo": {
+    "status": "Out",
+    "until": "2026-11-23",
+    "note": "DAL WR, ankle"
+  },
+  "Caleb Lohner": {
+    "status": "Out",
+    "until": "2026-11-23",
+    "note": "DEN TE, foot"
+  },
+  "Kenneth Walker III": {
+    "status": "Out",
+    "until": "2026-11-23",
+    "note": "KC RB, groin"
+  },
+  "Brenen Thompson": {
+    "status": "Doubtful",
+    "until": "2026-11-23",
+    "note": "LAC WR, hamstring"
+  },
+  "Jared Wayne": {
+    "status": "Out",
+    "until": "2026-11-23",
+    "note": "MIA WR, quadricep"
+  },
+  "Jordan Addison": {
+    "status": "Out",
+    "until": "2026-11-23",
+    "note": "MIN WR, thumb"
+  },
+  "Isaiah Williams": {
+    "status": "Out",
+    "until": "2026-11-23",
+    "note": "NYJ WR, ribs"
+  },
+  "Omar Cooper Jr.": {
+    "status": "Out",
+    "until": "2026-11-23",
+    "note": "NYJ WR, ankle"
+  },
+  "Dontayvion Wicks": {
+    "status": "Out",
+    "until": "2026-11-23",
+    "note": "PHI WR, ankle"
+  }
+}

@@ -1,0 +1,23 @@
+V4.1 LIVE INFERENCE FIX
+
+Root cause of identical live predictions in V4.0:
+- Training used play-by-play efficiency features (EPA, success, pressure proxy, explosives, etc.).
+- predictor.py still built upcoming-game rows from nflreadpy weekly box-score team stats.
+- The trained V4 feature names therefore did not exist in the live data, so most/all inputs became NaN.
+- SimpleImputer replaced those missing inputs with the same training medians for every game, producing repeated predictions.
+
+V4.1 fixes the source mismatch:
+- live predictor now builds current-season team-game features from the same play-by-play efficiency pipeline used in training;
+- completed games before the scheduled week feed season/L3/L5/L8 pregame values;
+- rest and weather features are handled from the schedule;
+- API exposes feature availability and a short missing-feature list;
+- model/run labels updated to 4.1-efficiency;
+- Props UI is balanced across passing, rushing, receiving yards and receptions instead of sorting all stats together (which caused passing yards to occupy the first 24 cards).
+
+REBUILD REQUIRED:
+python backend/build_all.py
+Then start:
+python backend/app.py
+
+Acceptance check:
+/api/adjusted-predictions should show materially populated features and matchup-specific predictions.

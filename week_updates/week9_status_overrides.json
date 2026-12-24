@@ -1,0 +1,154 @@
+{
+  "_how_to": "\"Player Name\": \"Out\" or \"Active\", or {\"status\": \"Out\", \"until\": \"2026-11-09\"} so it switches off after that date. Your call beats the injury report.",
+  "_updated": "2026-11-07, NFL Week 9 final injury reports + QB changes",
+  "Jalen Hurts": {
+    "status": "Out",
+    "until": "2027-02-15",
+    "note": "IR, blood clot (calf)"
+  },
+  "Sam Darnold": {
+    "status": "Out",
+    "until": "2026-11-09",
+    "note": "quad"
+  },
+  "Kyler Murray": {
+    "status": "Out",
+    "until": "2026-11-09",
+    "note": "hamstring"
+  },
+  "Deshaun Watson": {
+    "status": "Out",
+    "until": "2026-11-09",
+    "note": "not starting; Shedeur Sanders starts"
+  },
+  "Jacoby Brissett": {
+    "status": "Out",
+    "until": "2026-11-09",
+    "note": "benched, 3rd string"
+  },
+  "Tanner McKee": {
+    "status": "Out",
+    "until": "2026-11-09",
+    "note": "backup now; Joe Milton starts"
+  },
+  "Lamar Jackson": {
+    "status": "Out",
+    "until": "2026-11-16",
+    "note": "thumb"
+  },
+  "Tyler Huntley": {
+    "status": "Out",
+    "until": "2026-11-16",
+    "note": "toe"
+  },
+  "Bam Knight": {
+    "status": "Out",
+    "until": "2026-11-09",
+    "note": "ARI RB, concussion"
+  },
+  "Brian Robinson": {
+    "status": "Out",
+    "until": "2026-11-09",
+    "note": "ATL RB, hamstring"
+  },
+  "Zachariah Branch": {
+    "status": "Out",
+    "until": "2026-11-09",
+    "note": "ATL WR, hamstring"
+  },
+  "KaVontae Turpin": {
+    "status": "Out",
+    "until": "2026-11-09",
+    "note": "DAL WR, ribs"
+  },
+  "Josh Whyle": {
+    "status": "Out",
+    "until": "2026-11-09",
+    "note": "GB TE, concussion"
+  },
+  "Terrance Ferguson": {
+    "status": "Out",
+    "until": "2026-11-09",
+    "note": "LA TE, ankle"
+  },
+  "David Njoku": {
+    "status": "Doubtful",
+    "until": "2026-11-09",
+    "note": "LAC TE, fibula"
+  },
+  "Brenen Thompson": {
+    "status": "Doubtful",
+    "until": "2026-11-09",
+    "note": "LAC WR, quadricep"
+  },
+  "A.J. Brown": {
+    "status": "Out",
+    "until": "2026-11-09",
+    "note": "NE WR, ankle"
+  },
+  "TreVeyon Henderson": {
+    "status": "Out",
+    "until": "2026-11-09",
+    "note": "NE RB, illness"
+  },
+  "CJ Donaldson": {
+    "status": "Out",
+    "until": "2026-11-09",
+    "note": "NO RB, shoulder"
+  },
+  "Cam Skattebo": {
+    "status": "Doubtful",
+    "until": "2026-11-09",
+    "note": "NYG RB, hamstring"
+  },
+  "Garrett Wilson": {
+    "status": "Out",
+    "until": "2026-11-09",
+    "note": "NYJ WR, concussion"
+  },
+  "DeVonta Smith": {
+    "status": "Out",
+    "until": "2026-11-09",
+    "note": "PHI WR, hamstring"
+  },
+  "Britain Covey": {
+    "status": "Out",
+    "until": "2026-11-09",
+    "note": "PHI WR, knee"
+  },
+  "Dontayvion Wicks": {
+    "status": "Out",
+    "until": "2026-11-09",
+    "note": "PHI WR, ankle"
+  },
+  "Rashid Shaheed": {
+    "status": "Out",
+    "until": "2026-11-09",
+    "note": "SEA WR, knee"
+  },
+  "Mike Evans": {
+    "status": "Out",
+    "until": "2026-11-09",
+    "note": "SF WR, ribs"
+  },
+  "Christian Kirk": {
+    "status": "Out",
+    "until": "2026-11-09",
+    "note": "SF WR, knee"
+  },
+  "Deebo Samuel Sr.": {
+    "status": "Out",
+    "until": "2026-11-09",
+    "note": "SF WR, hamstring"
+  },
+  "Dyami Brown": {
+    "status": "Out",
+    "until": "2026-11-09",
+    "note": "WAS WR, calf"
+  },
+  "Treylon Burks": {
+    "status": "Out",
+    "until": "2026-11-09",
+    "note": "WAS WR, foot"
+  }
+}

@@ -1,0 +1,9 @@
+V4 is the efficiency-engine build.
+Run in a NEW folder:
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r backend/requirements.txt
+python backend/build_all.py
+
+This build downloads multi-season play-by-play and will take materially longer than V3.
+Do not use V4 live until build_all completes and validation/test metrics are reviewed.

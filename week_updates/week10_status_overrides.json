@@ -1,0 +1,114 @@
+{
+  "_how_to": "\"Player Name\": \"Out\" or \"Active\", or {\"status\": \"Out\", \"until\": \"2026-11-15\"} so it switches off after that date. Your call beats the injury report.",
+  "_updated": "2026-11-13, NFL Week 10 Friday injury reports + QB/roster news",
+  "Jalen Hurts": {
+    "status": "Out",
+    "until": "2027-02-15",
+    "note": "IR, blood clot (calf)"
+  },
+  "Lamar Jackson": {
+    "status": "Out",
+    "until": "2026-12-31",
+    "note": "thumb, 6-10 weeks"
+  },
+  "Sam Darnold": {
+    "status": "Out",
+    "until": "2026-11-15",
+    "note": "ribs/quad, targeting Week 12"
+  },
+  "Kyler Murray": {
+    "status": "Out",
+    "until": "2026-11-15",
+    "note": "hamstring (Friday: OUT)"
+  },
+  "Carson Wentz": {
+    "status": "Out",
+    "until": "2026-11-15",
+    "note": "throwing hand; Cousins starts"
+  },
+  "Malik Willis": {
+    "status": "Out",
+    "until": "2026-12-07",
+    "note": "IR, core muscle"
+  },
+  "Gardner Minshew": {
+    "status": "Out",
+    "until": "2026-12-31",
+    "note": "IR, elbow UCL"
+  },
+  "Brock Purdy": {
+    "status": "Out",
+    "until": "2026-11-15",
+    "note": "questionable, Mac Jones starts"
+  },
+  "Joe Fagnano": {
+    "status": "Out",
+    "until": "2026-11-16",
+    "note": "backup; Brissett starts"
+  },
+  "Shedeur Sanders": {
+    "status": "Out",
+    "until": "2026-11-15",
+    "note": "backup again; Watson starts"
+  },
+  "Puka Nacua": {
+    "status": "Out",
+    "until": "2026-12-13",
+    "note": "knee/toe, out for a significant period"
+  },
+  "Davante Adams": {
+    "status": "Out",
+    "until": "2026-12-06",
+    "note": "IR, hamstring"
+  },
+  "Jordan Whittington": {
+    "status": "Out",
+    "until": "2026-12-06",
+    "note": "IR"
+  },
+  "Terrance Ferguson": {
+    "status": "Out",
+    "until": "2026-11-15",
+    "note": "LA TE, ankle/hamstring (Friday: OUT)"
+  },
+  "T.J. Hockenson": {
+    "status": "Out",
+    "until": "2026-11-15",
+    "note": "MIN TE (Friday: OUT)"
+  },
+  "Jauan Jennings": {
+    "status": "Out",
+    "until": "2026-11-15",
+    "note": "MIN WR (Friday: OUT)"
+  },
+  "Marvin Harrison Jr.": {
+    "status": "Out",
+    "until": "2026-11-15",
+    "note": "HOU WR, hamstring (Friday: OUT)"
+  },
+  "Brevin Jordan": {
+    "status": "Out",
+    "until": "2026-11-15",
+    "note": "HOU TE, finger/foot (Friday: OUT)"
+  },
+  "TreVeyon Henderson": {
+    "status": "Out",
+    "until": "2026-11-15",
+    "note": "NE RB, illness"
+  },
+  "Josh Jacobs": {
+    "status": "Out",
+    "until": "2026-11-15",
+    "note": "GB RB, fractured finger, surgery; did not practice"
+  },
+  "Michael Wilson": {
+    "status": "Out",
+    "until": "2026-11-15",
+    "note": "ARI WR"
+  },
+  "Mike Evans": {
+    "status": "Out",
+    "until": "2026-11-15",
+    "note": "Achilles tendinitis, at least one more game"
+  }
+}

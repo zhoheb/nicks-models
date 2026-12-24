@@ -1,0 +1,137 @@
+{
+  "status": "VERIFIED_FALLBACK",
+  "source": "Oct. 1, 2026 published Steelers\u2013Browns prop markets",
+  "message": "Current published lines loaded locally because the live sportsbook API is unauthorized. Prices are shown only where verified.",
+  "game": "Pittsburgh Steelers at Cleveland Browns",
+  "observed_date": "2026-10-01",
+  "rows": [
+    {
+      "player": "Pat Freiermuth",
+      "market": "player_reception_yds",
+      "side": "Over",
+      "line": 28.5,
+      "price": -114,
+      "book": "FanDuel (published today)"
+    },
+    {
+      "player": "Jaylen Warren",
+      "market": "player_rush_yds",
+      "side": "Over",
+      "line": 65.5,
+      "price": null,
+      "book": "Published market line"
+    },
+    {
+      "player": "Jaylen Warren",
+      "market": "player_rush_attempts",
+      "side": "Over",
+      "line": 15.5,
+      "price": null,
+      "book": "Published market line"
+    },
+    {
+      "player": "Aaron Rodgers",
+      "market": "player_pass_yds",
+      "side": "Under",
+      "line": 212.5,
+      "price": null,
+      "book": "Published market line"
+    },
+    {
+      "player": "Deshaun Watson",
+      "market": "player_pass_completions",
+      "side": "Under",
+      "line": 18.5,
+      "price": null,
+      "book": "Published market line"
+    },
+    {
+      "player": "Deshaun Watson",
+      "market": "player_pass_longest_completion",
+      "side": "Under",
+      "line": 32.5,
+      "price": null,
+      "book": "Published market line"
+    },
+    {
+      "player": "Jaylen Warren",
+      "market": "first_touchdown",
+      "side": "Yes",
+      "line": null,
+      "price": 450,
+      "book": "Published market board"
+    },
+    {
+      "player": "Quinshon Judkins",
+      "market": "first_touchdown",
+      "side": "Yes",
+      "line": null,
+      "price": 500,
+      "book": "Published market board"
+    },
+    {
+      "player": "DK Metcalf",
+      "market": "first_touchdown",
+      "side": "Yes",
+      "line": null,
+      "price": 750,
+      "book": "Published market board"
+    },
+    {
+      "player": "Denzel Boston",
+      "market": "first_touchdown",
+      "side": "Yes",
+      "line": null,
+      "price": 800,
+      "book": "Published market board"
+    },
+    {
+      "player": "KC Concepcion",
+      "market": "first_touchdown",
+      "side": "Yes",
+      "line": null,
+      "price": 950,
+      "book": "Published market board"
+    },
+    {
+      "player": "Michael Pittman Jr.",
+      "market": "first_touchdown",
+      "side": "Yes",
+      "line": null,
+      "price": 950,
+      "book": "Published market board"
+    },
+    {
+      "player": "Pat Freiermuth",
+      "market": "first_touchdown",
+      "side": "Yes",
+      "line": null,
+      "price": 1400,
+      "book": "Published market board"
+    },
+    {
+      "player": "Deshaun Watson",
+      "market": "first_touchdown",
+      "side": "Yes",
+      "line": null,
+      "price": 1500,
+      "book": "Published market board"
+    },
+    {
+      "player": "Darnell Washington",
+      "market": "first_touchdown",
+      "side": "Yes",
+      "line": null,
+      "price": 1750,
+      "book": "Published market board"
+    },
+    {
+      "player": "Jerry Jeudy",
+      "market": "first_touchdown",
+      "side": "Yes",
+      "line": null,
+      "price": 2000,
+      "book": "Published market board"
+    }
+  ]
+}

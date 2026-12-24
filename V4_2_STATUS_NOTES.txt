@@ -1,0 +1,11 @@
+NFL Edge V4.2 Live Status
+
+Adds a truthful freshness monitor to the dashboard.
+- Dashboard/API polling: 60 seconds while the page is open.
+- nflverse play-by-play feature cache: refreshes every 15 minutes when predictions are requested.
+- Shows latest completed 2026 week represented in live football features.
+- Shows odds API configuration and last request time.
+- Shows availability override file freshness.
+- Clearly distinguishes live feature refresh from model coefficient training.
+
+Important: V4.2 does NOT pretend the model coefficients retrain every minute. The trained coefficients remain the chronologically evaluated 2016-23 model (2024 validation, 2025 test), while 2026 matchup features update from completed games. Automated production refitting should be added only with a separate frozen benchmark and versioned model snapshots.

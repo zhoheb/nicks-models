@@ -1,0 +1,22 @@
+NFL EDGE V3.1 TEST RUN
+
+1. Open Terminal.
+2. cd ~/Downloads/nfl_edge_model_v3_1_test_run
+3. python3 -m venv .venv
+4. source .venv/bin/activate
+5. python -m pip install -r backend/requirements.txt
+6. python backend/build_all.py
+7. python backend/app.py
+8. Leave Terminal open and visit:
+   http://127.0.0.1:8765
+9. Diagnostic endpoint:
+   http://127.0.0.1:8765/api/tonight
+
+IMPORTANT:
+- V3.1 fixes the duplicated-live-game bug. Upcoming games now use each team's
+  completed 2026 games to construct its own next-game feature vector.
+- The football model is historical/statistical. It does NOT yet incorporate
+  a complete real-time injury adjustment.
+- Player projections are baseline recent-form projections. Sportsbook prop
+  edges require an odds API key and should not be treated as fully calibrated
+  prop probabilities yet.

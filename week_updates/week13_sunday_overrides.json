@@ -1,0 +1,208 @@
+{
+ "_updated": "2026-12-06, NFL Week 13 Sunday game-day statuses",
+ "Brock Purdy": {
+  "status": "Active",
+  "until": "2026-12-08",
+  "note": "SF QB, rejoined team, starts vs NYG"
+ },
+ "Joe Burrow": {
+  "status": "Active",
+  "until": "2026-12-08",
+  "note": "CIN QB, ankle, expected to play"
+ },
+ "Justin Herbert": {
+  "status": "Active",
+  "until": "2026-12-08",
+  "note": "LAC QB, cleared concussion protocol, starts at TB"
+ },
+ "Mac Jones": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "SF QB, ankle (backup)"
+ },
+ "Michael Penix Jr.": {
+  "status": "Active",
+  "until": "2026-12-08",
+  "note": "ATL QB, back, active and starting vs DET"
+ },
+ "Carson Beck": {
+  "status": "Out",
+  "until": "2026-12-08",
+  "note": "ARI QB, back"
+ },
+ "Deebo Samuel": {
+  "status": "Out",
+  "until": "2026-12-08",
+  "note": "SF WR, shoulder"
+ },
+ "Deebo Samuel Sr.": {
+  "status": "Out",
+  "until": "2026-12-08",
+  "note": "SF WR, shoulder"
+ },
+ "Parker Washington": {
+  "status": "Out",
+  "until": "2026-12-08",
+  "note": "JAX WR, shoulder"
+ },
+ "Derius Davis": {
+  "status": "Out",
+  "until": "2026-12-08",
+  "note": "LAC WR, concussion"
+ },
+ "Brenen Thompson": {
+  "status": "Out",
+  "until": "2026-12-08",
+  "note": "LAC WR, hamstring"
+ },
+ "Brenton Strange": {
+  "status": "Out",
+  "until": "2026-12-08",
+  "note": "JAX TE, concussion"
+ },
+ "Colston Loveland": {
+  "status": "Out",
+  "until": "2026-12-08",
+  "note": "CHI TE, knee"
+ },
+ "Cam Skattebo": {
+  "status": "Out",
+  "until": "2026-12-08",
+  "note": "NYG RB, calf"
+ },
+ "Bhayshul Tuten": {
+  "status": "Out",
+  "until": "2026-12-08",
+  "note": "JAX RB, ankle/foot"
+ },
+ "Tyrone Tracy Jr.": {
+  "status": "Doubtful",
+  "until": "2026-12-08",
+  "note": "NYG RB, hamstring"
+ },
+ "Marvin Harrison Jr.": {
+  "status": "Doubtful",
+  "until": "2026-12-08",
+  "note": "HOU WR, not expected to play"
+ },
+ "Josh Jacobs": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "GB RB"
+ },
+ "Christian Watson": {
+  "status": "Active",
+  "until": "2026-12-08",
+  "note": "GB WR, cleared concussion protocol"
+ },
+ "Matthew Golden": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "GB WR"
+ },
+ "Tee Higgins": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "CIN WR, hamstring"
+ },
+ "Malik Nabers": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "NYG WR, heel"
+ },
+ "Mike Evans": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "SF WR"
+ },
+ "Carnell Tate": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "TEN WR"
+ },
+ "Denzel Boston": {
+  "status": "Doubtful",
+  "until": "2026-12-08",
+  "note": "CLE WR, quad, unlikely to play"
+ },
+ "Harold Fannin Jr.": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "CLE TE"
+ },
+ "DeVonta Smith": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "PHI WR"
+ },
+ "Romeo Doubs": {
+  "status": "Active",
+  "until": "2026-12-08",
+  "note": "NE WR, activated from IR, expected to play"
+ },
+ "Tre Harris": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "LAC WR, back"
+ },
+ "David Njoku": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "LAC TE, shoulder"
+ },
+ "Michael Pittman Jr.": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "PIT WR, foot, full practice Fri, expected to play"
+ },
+ "Pat Freiermuth": {
+  "status": "Questionable",
+  "until": "2026-12-08",
+  "note": "PIT TE, illness, full practice Fri, expected to play"
+ },
+ "Darnell Washington": {
+  "status": "Active",
+  "until": "2026-12-08",
+  "note": "PIT TE, full practice, no status"
+ },
+ "Kayshon Boutte": {
+  "status": "Out",
+  "until": "2026-12-08",
+  "note": "HOU WR"
+ },
+ "Dallas Goedert": {
+  "status": "Out",
+  "until": "2026-12-08",
+  "note": "PHI TE, shoulder"
+ },
+ "Antonio Williams": {
+  "status": "Out",
+  "until": "2026-12-08",
+  "note": "WAS WR, knee"
+ },
+ "Jahan Dotson": {
+  "status": "Out",
+  "until": "2026-12-08",
+  "note": "ATL WR, hamstring"
+ },
+ "Malik Washington": {
+  "status": "Out",
+  "until": "2026-12-08",
+  "note": "MIA WR, knee"
+ },
+ "Kimani Vidal": {
+  "status": "Out",
+  "until": "2026-12-08",
+  "note": "LAC RB, knee"
+ },
+ "Chimere Dike": {
+  "status": "Out",
+  "until": "2026-12-08",
+  "note": "TEN WR, shoulder"
+ },
+ "Tank Bigsby": {
+  "status": "Doubtful",
+  "until": "2026-12-08",
+  "note": "PHI RB, abdomen"
+ }
+}

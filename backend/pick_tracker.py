@@ -73,11 +73,30 @@ def _week_key(commence_time):
     return (d - timedelta(days=(d.weekday() - 1) % 7)).isoformat()
 
 
+GAME_DAY_FROM = '2026-12-22'  # V6.2.1: NFL week 16 onward; older weeks keep the plain cap
+
+
+def _saved_on_game_day(r):
+    """True when the pick was saved on its game's own day (US Eastern), before kickoff."""
+    try:
+        from zoneinfo import ZoneInfo
+        et = ZoneInfo('America/New_York')
+        ko = datetime.fromisoformat(str(r['commence_time']).replace('Z', '+00:00'))
+        made = datetime.fromisoformat(str(r['created_at']).replace('Z', '+00:00'))
+        return made < ko and made.astimezone(et).date() == ko.astimezone(et).date()
+    except Exception:
+        return False
+
+
 def _capped(rows, cap=None):
     """Keep the first `cap` saved picks of each grade in each NFL week (picks saved before the cap existed)."""
     seen, keep = {}, set()
     for r in sorted(rows, key=lambda r: r['id']):
         k = (_week_key(r.get('commence_time')), r.get('grade'))
+        # V6.2.1 game-day BETs bypass weekly per-grade cap (Zach 2026-12-25): always shown, not counted
+        if k[0] >= GAME_DAY_FROM and _saved_on_game_day(r):
+            keep.add(r['id'])
+            continue
         seen[k] = seen.get(k, 0) + 1
         if seen[k] <= (cap or _cap_for(k[0])):
             keep.add(r['id'])
@@ -92,22 +111,30 @@ def log(bets):
     new = 0
     with store.conn() as c:
         counts = {}
-        for r in c.execute("SELECT pick_key, commence_time, grade FROM board_picks"):
+        for r in c.execute("SELECT pick_key, commence_time, grade, created_at FROM board_picks"):
             k = (_week_key(r['commence_time']), r['grade'])
+            if k[0] >= GAME_DAY_FROM and _saved_on_game_day(r):
+                continue  # V6.2.1: game-day picks don't use up the weekly cap
             counts.setdefault(k, set()).add(r['pick_key'])
         for b in bets or []:
             if b.get('verdict') != 'BET' or not b.get('event_id'):
                 continue
             try:
-                if datetime.fromisoformat(b['commence_time'].replace('Z', '+00:00')) <= now:
+                ko = datetime.fromisoformat(b['commence_time'].replace('Z', '+00:00'))
+                if ko <= now:
                     continue
             except (KeyError, ValueError, AttributeError):
                 continue
             k = (_week_key(b['commence_time']), b.get('grade'))
             saved = counts.setdefault(k, set())
-            if _key(b) not in saved and len(saved) >= _cap_for(k[0]):
+            # V6.2.1 game-day BETs bypass weekly per-grade cap (Zach 2026-12-25)
+            from zoneinfo import ZoneInfo
+            _et = ZoneInfo('America/New_York')
+            game_day = ko.astimezone(_et).date() == now.astimezone(_et).date()
+            if not game_day and _key(b) not in saved and len(saved) >= _cap_for(k[0]):
                 continue
-            saved.add(_key(b))
+            if not game_day:
+                saved.add(_key(b))
             cur = c.execute("""INSERT OR IGNORE INTO board_picks(created_at,pick_key,event_id,commence_time,game,home_team,away_team,
                 market,selection,line,player,player_team,bet,book,price,grade,grade_score,ev,fair_prob,model_prob,stake_pct,units,why_json)
                 VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",

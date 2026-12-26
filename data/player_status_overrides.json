@@ -1,6 +1,6 @@
 {
   "_how_to": "\"Player Name\": \"Out\" or \"Active\", or {\"status\": \"Out\", \"until\": \"2026-11-22\"} so it switches off after that date. Your call beats the injury report.",
-  "_updated": "2026-12-25 Christmas: final game statuses for Fri/Sat games + Thu practice for Sun/Mon teams (DNP=Questionable, rest days skipped).",
+  "_updated": "2026-12-26 Saturday: final game statuses (Friday reports) for Sat/Sun games; NYG/DET from latest practice (DNP=Questionable).",
   "Jalen Hurts": {
     "status": "Out",
     "until": "2027-01-11",
@@ -134,7 +134,7 @@
   "Kedon Slovis": {
     "status": "Out",
     "until": "2026-12-29",
-    "note": "QB out week 16 (team news)"
+    "note": "ARI QB, chest, game status"
   },
   "Marlin Klein": {
     "status": "Out",
@@ -144,7 +144,7 @@
   "Drake Maye": {
     "status": "Out",
     "until": "2026-12-29",
-    "note": "QB out week 16 (team news)"
+    "note": "NE QB, fibula, game status"
   },
   "Saquon Barkley": {
     "status": "Out",
@@ -169,17 +169,17 @@
   "Mason Rudolph": {
     "status": "Out",
     "until": "2026-12-29",
-    "note": "QB out week 16 (team news)"
+    "note": "PIT QB, hamstring, game status"
   },
   "Olamide Zaccheaus": {
-    "status": "Questionable",
+    "status": "Active",
     "until": "2026-12-29",
-    "note": "ATL WR, DNP Wednesday"
+    "note": "ATL WR, off latest injury report (cleared)"
   },
   "Bijan Robinson": {
-    "status": "Questionable",
+    "status": "Out",
     "until": "2026-12-29",
-    "note": "ATL RB, knee, DNP"
+    "note": "ATL RB, knee, game status"
   },
   "Keleki Latu": {
     "status": "Out",
@@ -187,9 +187,9 @@
     "note": "BUF TE, thumb, game status"
   },
   "Darren Waller": {
-    "status": "Questionable",
+    "status": "Doubtful",
     "until": "2026-12-29",
-    "note": "CAR TE, knee, DNP"
+    "note": "CAR TE, knee, game status"
   },
   "Colbie Young": {
     "status": "Questionable",
@@ -202,54 +202,54 @@
     "note": "HOU WR, abdomen, game status"
   },
   "LeQuint Allen Jr.": {
-    "status": "Questionable",
+    "status": "Out",
     "until": "2026-12-29",
-    "note": "JAX RB, shoulder, DNP"
+    "note": "JAX RB, shoulder, game status"
   },
   "Travis Hunter": {
-    "status": "Questionable",
+    "status": "Active",
     "until": "2026-12-29",
-    "note": "JAX WR, DNP Wednesday"
+    "note": "JAX WR, off latest injury report (cleared)"
   },
   "Tre Harris": {
-    "status": "Questionable",
+    "status": "Out",
     "until": "2026-12-29",
-    "note": "LAC WR, back, DNP"
+    "note": "LAC WR, back, game status"
   },
   "Michael Mayer": {
-    "status": "Questionable",
+    "status": "Out",
     "until": "2026-12-29",
-    "note": "LV TE, knee, DNP"
+    "note": "LV TE, knee, game status"
   },
   "Jalen Reagor": {
-    "status": "Questionable",
+    "status": "Out",
     "until": "2026-12-29",
-    "note": "MIA WR, groin, DNP"
+    "note": "MIA WR, groin, game status"
   },
   "Reggie Gilliam": {
-    "status": "Questionable",
+    "status": "Out",
     "until": "2026-12-29",
-    "note": "NE FB, wrist, DNP"
+    "note": "NE FB, wrist, game status"
   },
   "TreVeyon Henderson": {
-    "status": "Questionable",
+    "status": "Out",
     "until": "2026-12-29",
-    "note": "NE RB, illness, DNP"
+    "note": "NE RB, illness, game status"
   },
   "Tyler Shough": {
-    "status": "Questionable",
+    "status": "Out",
     "until": "2026-12-29",
-    "note": "NO QB, shoulder, DNP"
+    "note": "NO QB, shoulder, game status"
   },
   "Barion Brown": {
-    "status": "Questionable",
+    "status": "Out",
     "until": "2026-12-29",
-    "note": "NO WR, knee, DNP"
+    "note": "NO WR, knee, game status"
   },
   "Pat Freiermuth": {
     "status": "Questionable",
     "until": "2026-12-29",
-    "note": "PIT TE, knee, DNP"
+    "note": "PIT TE, knee, game status"
   },
   "Zach Charbonnet": {
     "status": "Out",
@@ -257,24 +257,24 @@
     "note": "SEA RB, concussion, game status"
   },
   "Mike Evans": {
-    "status": "Questionable",
+    "status": "Out",
     "until": "2026-12-29",
-    "note": "SF WR, achilles, DNP"
+    "note": "SF WR, achilles, game status"
   },
   "Deebo Samuel Sr.": {
-    "status": "Questionable",
+    "status": "Out",
     "until": "2026-12-29",
-    "note": "SF WR, shoulder, DNP"
+    "note": "SF WR, shoulder, game status"
   },
   "Bucky Irving": {
-    "status": "Questionable",
+    "status": "Out",
     "until": "2026-12-29",
-    "note": "TB RB, ankle, DNP"
+    "note": "TB RB, ankle, game status"
   },
   "Carnell Tate": {
-    "status": "Questionable",
+    "status": "Out",
     "until": "2026-12-29",
-    "note": "TEN WR, ankle, DNP"
+    "note": "TEN WR, ankle, game status"
   },
   "Treylon Burks": {
     "status": "Out",
@@ -297,9 +297,9 @@
     "note": "CHI TE, cleared (knee), plays Christmas"
   },
   "Drake London": {
-    "status": "Questionable",
+    "status": "Out",
     "until": "2026-12-29",
-    "note": "ATL WR, still in concussion protocol, limited practice"
+    "note": "ATL WR, concussion, game status"
   },
   "Chase Brown": {
     "status": "Questionable",
@@ -309,17 +309,17 @@
   "Jalen Coker": {
     "status": "Questionable",
     "until": "2026-12-29",
-    "note": "CAR WR, quadricep, DNP"
+    "note": "CAR WR, quadricep, game status"
   },
   "Camden Brown": {
-    "status": "Questionable",
+    "status": "Out",
     "until": "2026-12-29",
-    "note": "DAL WR, collarbone, DNP"
+    "note": "DAL WR, collarbone, game status"
   },
   "Amon-Ra St. Brown": {
-    "status": "Questionable",
+    "status": "Active",
     "until": "2026-12-29",
-    "note": "DET WR, ribs, DNP"
+    "note": "DET WR, off latest injury report (cleared)"
   },
   "Davante Adams": {
     "status": "Out",
@@ -330,5 +330,45 @@
     "status": "Questionable",
     "until": "2026-12-29",
     "note": "NYG WR, knee, DNP"
+  },
+  "Ke'Shawn Williams": {
+    "status": "Questionable",
+    "until": "2026-12-29",
+    "note": "ARI WR, knee, game status"
+  },
+  "Tyler Goodson": {
+    "status": "Questionable",
+    "until": "2026-12-29",
+    "note": "DAL RB, knee, game status"
+  },
+  "David Njoku": {
+    "status": "Questionable",
+    "until": "2026-12-29",
+    "note": "LAC TE, foot, game status"
+  },
+  "Kimani Vidal": {
+    "status": "Questionable",
+    "until": "2026-12-29",
+    "note": "LAC RB, knee, game status"
+  },
+  "Rhamondre Stevenson": {
+    "status": "Questionable",
+    "until": "2026-12-29",
+    "note": "NE RB, knee, game status"
+  },
+  "Tommy DeVito": {
+    "status": "Questionable",
+    "until": "2026-12-29",
+    "note": "NE QB, chest, game status"
+  },
+  "Jeremy Ruckert": {
+    "status": "Questionable",
+    "until": "2026-12-29",
+    "note": "NYJ TE, elbow, game status"
+  },
+  "Isaac Guerendo": {
+    "status": "Questionable",
+    "until": "2026-12-29",
+    "note": "SF RB, pectoral, game status"
   }
 }
